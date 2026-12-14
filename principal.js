@@ -1,0 +1,1 @@
+A aplicação do GitHub Copilot é a única experiência de desktop para desenvolvimento orientado por agentes criada nativamente no GitHub. Disponível para macOS, Windows e Linux, em qualquer plano do Copilot, ou traga a sua chave. https://github.com/features/copilot?mobile_download=true
